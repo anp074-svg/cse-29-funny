@@ -14,8 +14,10 @@ body {
   font-weight: bold;
   position: relative;
   z-index: 1;
-  margin-top: 30px;
-  display: inline-block;
+  display: block;           
+  width: fit-content;
+  margin: 30px auto 0 auto;
+  text-align: center;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
