@@ -121,7 +121,7 @@ nav#menu ul {
     bottom: 0px;
     background-color: rgb(28, 2, 43);
     background-image: url(/Gifs/snow.gif);
-    border: rgb(255, 255, 255) 10px solid;
+    border: rgb(139, 139, 138) 10px solid;
     width: 220px;
     padding: 20px;
     
@@ -145,7 +145,7 @@ nav#menu img {
 nav#menu li {
     padding: 2px;
     margin: 5px;
-    color: rgb(247, 224, 241);
+    color: rgb(255, 255, 255);
     font-family: 'Satisfy', cursive;
     font-size: 16pt;
     text-align: center;
