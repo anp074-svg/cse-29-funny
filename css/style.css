@@ -14,7 +14,6 @@ body {
   font-weight: bold;
   position: relative;
   z-index: 1;
-  margin-left: 420px;
   margin-top: 30px;
   display: inline-block;
   -webkit-font-smoothing: antialiased;
@@ -38,11 +37,17 @@ body {
     font-weight: bold;
 }
 
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
 .top h2 {
-    text-align: justify;
+    text-align: center;
     width: 700px;
     margin-top: 50px;
-    margin-left: 350px;
     color: lemonchiffon;
 }
 
@@ -61,12 +66,12 @@ body {
     margin-top: 450px;
 }
 
-.movies h1 {
+.h1 {
     text-align: center;
     color: lemonchiffon;
 }
 
-.movies p {
+.p {
     text-align: justify;
     width: 700px;
     font-size: 25px;
@@ -74,12 +79,12 @@ body {
     color: lemonchiffon;
 }
 
-.movies img {
+.img {
     width: 700px;
     height:300px;
 }
 
-.movies hr {
+.hr {
     border: 0;
     clear:both;
     display:block;
@@ -160,14 +165,5 @@ nav#menu a {
 .side img:nth-of-type(3) {
     height: 260px;
     border: rgb(139, 139, 138) 7px solid;
-    
-}
-
-audio#music {
-	display: block;
-	position: fixed;
-    margin-left: 70px;
-	top: 650px;
-    width: 100px;
     
 }
