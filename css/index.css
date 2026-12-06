@@ -42,7 +42,7 @@ html, body {
 .container h1 {
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     font-size: 75px;
-    color: rgb(241, 120, 72);
+    color: rgb(255, 255, 255);
     margin-left: 390px;
 }
 
@@ -98,7 +98,7 @@ html, body {
     width: 510px;
     height: 380px;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    color: rgb(241, 77, 48);
+    color: rgb(255, 255, 255);
     margin-left: 520px;
     margin-top: 330px;
     font-size: 33px;
@@ -130,7 +130,7 @@ nav#menu ul {
 nav#menu h1 {
     font-size: 28px;
     padding-top: 55px;
-    color: lawngreen;
+    color: white;
     z-index: 2;
     font-family: 'Satisfy', cursive;
 }
@@ -155,7 +155,7 @@ nav#menu li {
 }
 
 nav#menu a {
-    color: rgb(243, 239, 239);
+    color: rgb(225, 255, 255);
     text-decoration: underline;
 }
 
