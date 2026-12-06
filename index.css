@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Warnes&display=swap');
 
 html, body {
+    color: white;
     background-image: url(https://thumbs.dreamstime.com/b/vector-flower-pattern-daisy-seamless-gingham-cute-plaid-girly-background-baby-heart-dot-tiny-design-easter-vintage-475317167.jpg);
     background-color: white;
     max-width: 100%;
