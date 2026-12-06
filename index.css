@@ -2,7 +2,7 @@
 
 html, body {
     color: white;
-    background-image: url(GIF/blink_space_black.gif);
+    background-image: url(/GIF/blink_space_black.gif);
     background-color: white;
     max-width: 100%;
     overflow-x: hidden;
