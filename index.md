@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+<html>
 <html lang="eng">
-<head>
-  <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TempleOs</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://fonts.google.com/specimen/VT323">
-</head>
+  </head>
   <body>
     <div id ="nav-placeholder">
       </div>
