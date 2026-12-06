@@ -28,7 +28,7 @@
       <div id="right-sidebar-placeholder">
       </div>
       <li><a href="greatest_quotes.html">Greatest Quotes</a></li>
-      <li><a href="greatest)images.html">Greatest Image</a></li>
+      <li><a href="greatest_images.html">Greatest Image</a></li>
     </div>
     <div id ="footer-placeholder">
     </div>
