@@ -21,14 +21,14 @@
          <div class="main-content-box">
            <h2>Pages</h2>
            <p>Search around!</p>
-           <p>[Greatest Quotes](https://anp074-svg.github.io/cse-29-funny/greatest_quotes.html)</p>
-           <p>[Greatest Image](https://anp074-svg.github.io/cse-29-funny/greatest_images.html)</p>
          </div>
          <div class="main-content-box">
          </div>
        </main>
       <div id="right-sidebar-placeholder">
       </div>
+      <li><a href="greatest_quotes.html">Greatest Quotes</a></li>
+      <li><a href="greatest)images.html">Greatest Image</a></li>
     </div>
     <div id ="footer-placeholder">
     </div>
