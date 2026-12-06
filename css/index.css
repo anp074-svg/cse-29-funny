@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Warnes&display=swap');
 
 html, body {
-    color: white;
-    background-image: url("GIF/blink_space_black.gif");
+    color: black;
+    background-image: url("../GIF/blink_space_black.gif");
     max-width: 100%;
     overflow-x: hidden;
 }
