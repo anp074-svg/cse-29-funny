@@ -1,4 +1,4 @@
-*Click [here](index.html) to load the secret (might even be the website)!*
+*Click [here](index2.html) to load the secret (might even be the website)!*
 
 ![Giffy](./GIF/dialup.gif)
 
