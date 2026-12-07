@@ -87,6 +87,13 @@ body {
     color: lemonchiffon;
 }
 
+.posters a,
+.posters a:visited,
+.posters a:hover,
+.posters a:active {
+    color: lemonchiffon;
+}
+
 .posters .poster-title {
     text-align: center;
     font-weight: bold;
