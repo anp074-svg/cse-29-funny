@@ -87,6 +87,11 @@ body {
     color: lemonchiffon;
 }
 
+.posters .poster-title {
+    text-align: center;
+    font-weight: bold;
+}
+
 .posters img {
     width: 450px;
     max-width: 90%;
