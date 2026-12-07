@@ -1,4 +1,5 @@
 *Click [here](https://anp074-svg.github.io/cse-29-funny/index2.html) to load the website!*
+**NOTE**: when entering the website please wait for the activity to load, it takes a while...
 
 ![Giffy](./GIF/dialup.gif)
 
