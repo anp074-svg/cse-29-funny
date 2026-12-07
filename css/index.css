@@ -159,6 +159,8 @@ nav#menu a {
     text-decoration: underline;
 }
 
+
+
 .visitor {
     display: flex;
     flex-direction: row;
@@ -167,7 +169,7 @@ nav#menu a {
     font-size: 12px;
     text-align: center;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    color: rgb(225, 225, 255);
+    color: white;
     margin-left: 310px;
 
 }
