@@ -1,4 +1,4 @@
-*Click here to enter!*
+*Click [here](index.html) to enter!*
 
 ![Giffy](./GIF/dialup)
 
