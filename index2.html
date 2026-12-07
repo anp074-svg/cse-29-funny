@@ -35,8 +35,93 @@
   </ul>
 </nav>
     </div>
+    <script src="https://jsdelivr.net"></script>
+
+<div class="welcome-box">
+  <h1 class="retro-title">Hello!</h1>
+  <p class="retro-subtitle">
+    This is the welcome section of the page, where it links to other parts of the website!
+  </p>
+
+  <h2 class="section-heading">✨ Gifs ✨</h2>
+  <p class="hint-text">(Psst... click all the frozen GIFs to start the dance party!)</p>
+
+  <div class="gif-grid">
+    <img src="./GIF/dialup.gif" alt="GIF 1" class="party-gif">
+    <img src="./GIF/gif2.gif" alt="GIF 2" class="party-gif" data-frozen="true">
+    <img src="./GIF/gif3.gif" alt="GIF 3" class="party-gif">
+
+    <img src="./GIF/gif6.gif" alt="GIF 6" class="party-gif" data-frozen="true">
+    <img src="./GIF/gif7.gif" alt="GIF 7" class="party-gif">
+    <img src="./GIF/gif8.gif" alt="GIF 8" class="party-gif">
+
+    <img src="./GIF/gif11.gif" alt="GIF 11" class="party-gif">
+    <img src="./GIF/gif12.gif" alt="GIF 12" class="party-gif">
+    <img src="./GIF/gif12.gif" alt="GIF 12" class="party-gif" data-frozen="true">
+    <img src="./GIF/gif14.gif" alt="GIF 14" class="party-gif">
+    <img src="./GIF/gif15.gif" alt="GIF 15" class="party-gif" data-frozen="true">
+
+  </div>
+</div>
+
+<div id="party-banner">🎉 DANCE PARTY FOUND! 🎉</div>
     <div id ="footer-placeholder">
     </div>
+    <script>
+  window.addEventListener("load", () => {
+    const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
+    let remainingToClick = frozenGifs.length;
+    let partyStarted = false;
+
+    frozenGifs.forEach((img) => {
+      const canvas = document.createElement("canvas");
+      canvas.width = img.naturalWidth || 200;
+      canvas.height = img.naturalHeight || 200;
+      canvas.className = "party-gif frozen";
+      canvas.title = "Click to wake me up!";
+
+      const ctx = canvas.getContext("2d");
+      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+      img.replaceWith(canvas);
+
+      canvas.addEventListener("click", () => {
+        img.classList.remove("frozen");
+        canvas.replaceWith(img);
+        remainingToClick--;
+
+        if (remainingToClick === 0 && !partyStarted) {
+          partyStarted = true;
+          triggerDanceParty();
+        }
+      });
+    });
+
+    function triggerDanceParty() {
+      document.getElementById("party-banner").style.display = "block";
+      
+      const end = Date.now() + 6000;
+      (function frame() {
+        confetti({
+          particleCount: 6,
+          angle: 60,
+          spread: 55,
+          origin: { x: 0 }
+        });
+        confetti({
+          particleCount: 6,
+          angle: 120,
+          spread: 55,
+          origin: { x: 1 }
+        });
+
+        if (Date.now() < end) {
+          requestAnimationFrame(frame);
+        }
+      })();
+    }
+  });
+</script>
   </body>
 </html>
 
