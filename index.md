@@ -1,4 +1,4 @@
-*Click [here](index2.html) to load the secret (might even be the website)!*
+*Click [here](https://anp074-svg.github.io/cse-29-funny/index2.html) to load the secret (might even be the website)!*
 
 ![Giffy](./GIF/dialup.gif)
 
