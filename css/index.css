@@ -8,11 +8,6 @@ html, body {
     overflow-x: hidden;
 }
 
-.grid-container, .main-content {
-    margin-left: 300px;
-    padding: 20px;
-}
-
 a {
     color: white;
 }
