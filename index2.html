@@ -57,13 +57,13 @@
 
 <div id="party-banner"> DANCE PARTY FOUND! </div>
 <div id ="footer-placeholder"></div>
-<audio id="party-song" src="mp3/joy.mp3" loop></audio>
+<audio id="party-song" src="mp3/joy.mp3" preload="auto"></audio>
     
-    <script src="https://jsdelivr.net"></script>
+    <script src="https://jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script>
     window.addEventListener("load", () => {
       const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
-      const partySong = document.getElementByID("party-song");
+      const partySong = document.getElementById("party-song");
       let remainingToClick = frozenGifs.length;
       let partyStarted = false;
 
