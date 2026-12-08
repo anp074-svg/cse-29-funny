@@ -56,15 +56,16 @@
 </div>
 
 <div id="party-banner"> DANCE PARTY FOUND! </div>
-    <div id ="footer-placeholder">
-    </div>
+<div id ="footer-placeholder"></div>
+    
+    <script src="https://jsdelivr.net"></script>
     <script>
-  window.addEventListener("load", () => {
-    const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
-    let remainingToClick = frozenGifs.length;
-    let partyStarted = false;
+    window.addEventListener("load", () => {
+      const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
+      let remainingToClick = frozenGifs.length;
+      let partyStarted = false;
 
-    frozenGifs.forEach((img) => {
+      frozenGifs.forEach((img) => {
       const canvas = document.createElement("canvas");
       canvas.width = img.naturalWidth || 200;
       canvas.height = img.naturalHeight || 200;
@@ -94,24 +95,18 @@
       const end = Date.now() + 6000;
       (function frame() {
         confetti({
-          particleCount: 6,
-          angle: 60,
-          spread: 55,
-          origin: { x: 0 }
-        });
-        confetti({
-          particleCount: 6,
-          angle: 120,
-          spread: 55,
-          origin: { x: 1 }
+          particleCount: 5,
+          angle: 270,
+          spread: 180,
+          origin: { x: Math.random(), y: -0.1}
+          gravity: 0.8
         });
 
-        if (Date.now() < end) {
-          requestAnimationFrame(frame);
-        }
-      })();
-    }
-  });
+       if (Date.now() < end) {
+        requestAnimationFrame(frame);
+      }
+    }());
+  }
 </script>
   </body>
 </html>
