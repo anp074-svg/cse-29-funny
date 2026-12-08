@@ -67,6 +67,8 @@
       let remainingToClick = frozenGifs.length;
       let partyStarted = false;
 
+      /*
+
       const START_TIME = 22.0;
       const LOOP_START = 22.0;
       const LOOP_END = 70.0;
@@ -77,6 +79,8 @@
         partySong.play();
       }
     });
+
+    */
 
       frozenGifs.forEach((img) => {
       const canvas = document.createElement("canvas");
@@ -105,12 +109,12 @@
     function triggerDanceParty() {
       document.getElementById("party-banner").style.display = "block";
 
-      partySong.currentTime = START_TIME;
-      partySong.volume = 0.69;
+      partySong.currentTime = 0.00;
+      partySong.volume = 0.8;
       partySong.play();
 
        const startAudio = () => {
-        partySong.currentTime = START_TIME;
+        partySong.currentTime = 0.00;
         partySong.play().catch((err) => {
           console.error("Audio playback failed:", err);
         });
