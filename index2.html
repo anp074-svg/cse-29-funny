@@ -98,15 +98,16 @@
           particleCount: 5,
           angle: 270,
           spread: 180,
-          origin: { x: Math.random(), y: -0.1}
+          origin: { x: Math.random(), y: -0.1},
           gravity: 0.8
         });
 
        if (Date.now() < end) {
         requestAnimationFrame(frame);
       }
-    }());
+    })();
   }
+});
 </script>
   </body>
 </html>
