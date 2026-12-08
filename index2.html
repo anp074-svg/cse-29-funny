@@ -57,13 +57,26 @@
 
 <div id="party-banner"> DANCE PARTY FOUND! </div>
 <div id ="footer-placeholder"></div>
+<audio id="party-song" src="mp3/joy.mp3" loop></audio>
     
     <script src="https://jsdelivr.net"></script>
     <script>
     window.addEventListener("load", () => {
       const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
+      const partySong = document.getElementByID("party-song");
       let remainingToClick = frozenGifs.length;
       let partyStarted = false;
+
+      const START_TIME = 22.0;
+      const LOOP_START = 22.0;
+      const LOOP_END = 70.0;
+
+      partySong.addEventListener("timeupdate", () => {
+      if (partySong.currentTime >= LOOP_END) {
+        partySong.currentTime = LOOP_START;
+        partySong.play();
+      }
+    });
 
       frozenGifs.forEach((img) => {
       const canvas = document.createElement("canvas");
@@ -91,6 +104,10 @@
 
     function triggerDanceParty() {
       document.getElementById("party-banner").style.display = "block";
+
+      partySong.currentTime = START_TIME;
+      partySong.volume = 0.69;
+      partySong.play();
       
       const end = Date.now() + 6000;
       (function frame() {
