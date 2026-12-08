@@ -40,16 +40,16 @@
 
   <div class="gif-grid">
     <img src="./GIF/biddy.gif" alt="GIF 1" class="party-gif">
-    <img src="./GIF/biddy.gif" alt="GIF 2" class="party-gif" data-frozen="true">
+    <img src="./GIF/biddy.gif" alt="GIF 2" class="party-gif">
     <img src="./GIF/biddy.gif" alt="GIF 3" class="party-gif">
 
-    <img src="./GIF/biddy.gif" alt="GIF 6" class="party-gif" data-frozen="true">
+    <img src="./GIF/biddy.gif" alt="GIF 6" class="party-gif">
     <img src="./GIF/biddy.gif" alt="GIF 7" class="party-gif">
     <img src="./GIF/biddy.gif" alt="GIF 8" class="party-gif">
 
     <img src="./GIF/biddy.gif" alt="GIF 11" class="party-gif">
     <img src="./GIF/biddy.gif" alt="GIF 12" class="party-gif">
-    <img src="./GIF/biddy.gif" alt="GIF 12" class="party-gif" data-frozen="true">
+    <img src="./GIF/biddy.gif" alt="GIF 12" class="party-gif">
 
 
   </div>
@@ -62,15 +62,18 @@
     <script>
     window.addEventListener("load", () => {
       const allGifs = Array.from(document.querySelectorAll("img.party-gif"));
+      const frozenGifs = [];
 
       const NUM_FREEZE = 3;
 
-      for (let i = allGifs.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i - 1));
-        (allGifs[i], allGifs[j] = [allGifs[j], allGifs[i];
+      for (let rowStart = 0; rowStart < allGifs.length; rowStart += 3) {
+      const row = allGifs.slice(rowStart, rowStart + 3);
+      if (row.length > 0) {
+        const randomPick = row[Math.floor(Math.random() * row.length)];
+        frozenGifs.push(randomPick);
       }
-      
-      const frozenGifs = document.querySelectorAll('img[data-frozen="true"]');
+    }
+
       let remainingToClick = frozenGifs.length;
       let partyStarted = false;
 
